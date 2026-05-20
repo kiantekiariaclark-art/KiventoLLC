@@ -1,0 +1,18 @@
+@theme inline {
+  --color-background: #0f0a00;
+  --color-foreground: #f5f0e8;
+  --color-primary: #c8860a;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1e1608;
+  --color-secondary-foreground: #f5f0e8;
+  --color-muted: #2a1f0e;
+  --color-muted-foreground: #a89070;
+  --color-accent: #c8860a;
+  --color-accent-foreground: #ffffff;
+  --color-border: #2a1f0e;
+  --color-card: #1a1005;
+  --color-card-foreground: #f5f0e8;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
